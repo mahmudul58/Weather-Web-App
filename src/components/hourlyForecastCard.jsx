@@ -5,7 +5,7 @@ function HourlyForecastCard({ data }) {
   const hourlyForecast = data.list.slice(0, 8);
 
   return (
-    <div className="w-full h-[360px] rounded-xl bg-white/70 backdrop-blur-md shadow-sm border border-white/50 overflow-hidden text-gray-800 font-sans flex flex-col">
+    <div className="w-full h-90 rounded-xl bg-white/70 backdrop-blur-md shadow-sm border border-white/50 overflow-hidden text-gray-800 font-sans flex flex-col">
       <div className="px-6 py-4 border-b border-white/50 text-xs font-semibold text-gray-600 uppercase tracking-wider bg-white/40 shrink-0">Hourly Forecast (Next 24h)</div>
       <div className="p-2 flex-1 overflow-y-auto space-y-1">
         {hourlyForecast.map((hour, index) => {
