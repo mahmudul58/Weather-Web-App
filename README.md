@@ -1,16 +1,80 @@
-# React + Vite
+# Weather App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive weather app built with React. Search for any city or use your current location to see the weather, air quality and forecast.
 
-Currently, two official plugins are available:
+**Live demo:** https://weather-app-three-liard.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Search weather by city name
+- Detect current location with the browser's Geolocation API
+- Current temperature, feels-like, humidity, wind, gusts and rain
+- Air Quality Index (AQI)
+- Next 24 hours forecast (3-hour steps)
+- 5-day forecast
+- Switch between °C and °F
+- Loading and error states
+- Responsive layout for mobile and desktop
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React 19
+- Vite
+- Tailwind CSS 4
+- TanStack Query
+- [OpenWeatherMap API](https://openweathermap.org/api)
+
+## Getting Started
+
+### Requirements
+
+- Node.js 20.19+ or 22.13+
+- A free API key from [OpenWeatherMap](https://home.openweathermap.org/api_keys)
+
+### Setup
+
+1. Clone the repository
+
+   ```bash
+   git clone https://github.com/mahmudul58/Weather-Web-App.git
+   cd Weather-Web-App
+   ```
+
+2. Install dependencies
+
+   ```bash
+   npm install
+   ```
+
+3. Create a `.env` file in the project root
+
+   ```env
+   VITE_WEATHER_API_KEY=your_api_key_here
+   ```
+
+4. Start the development server
+
+   ```bash
+   npm run dev
+   ```
+
+## Scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Start the development server |
+| `npm run build` | Build for production |
+| `npm run preview` | Preview the production build |
+| `npm run lint` | Run ESLint |
+
+## Project Structure
+
+```
+src/
+├── api/          # OpenWeatherMap requests
+├── components/   # Navbar and weather cards
+├── hooks/        # TanStack Query hooks
+├── App.jsx
+└── main.jsx
+```
